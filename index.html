@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b3d">
+  <meta name="description" content="EduPDF Library — discover and read educational books, notes and study material online.">
+  <title>EduPDF Library | Learn at your own pace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="EduPDF Library home">
+      <span class="brand-mark">▤</span><span>EduPDF <b>Library</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#library">Library</a><a href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#library">Explore PDFs <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR DIGITAL LEARNING SPACE</span>
+        <h1>Knowledge is just<br><span>one page away.</span></h1>
+        <p>Discover books, notes and study material in one simple library. Read online or download resources whenever you need them.</p>
+        <form class="search-box" id="searchForm" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search books, subjects, notes..." aria-label="Search library">
+          <button type="submit">Search <span>→</span></button>
+        </form>
+        <div class="hero-meta"><span>✓ Free access</span><span>✓ No account required</span><span>✓ Study anywhere</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="book-stack">
+          <div class="book book-back"><span>LEARN</span></div>
+          <div class="book book-mid"><span>GROW</span></div>
+          <div class="book book-front"><div class="book-symbol">▤</div><strong>YOUR<br>LIBRARY</strong><small>READ · LEARN · REPEAT</small></div>
+        </div>
+        <div class="float-card float-top">✦ <span>Keep learning</span></div>
+        <div class="float-card float-bottom"><span class="float-check">✓</span><span>Knowledge for everyone</span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Library benefits">
+      <div><strong>01</strong><span>Find resources</span></div>
+      <div><strong>02</strong><span>Read online</span></div>
+      <div><strong>03</strong><span>Download & learn</span></div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-heading">
+        <div><span class="section-kicker">THE COLLECTION</span><h2>Explore the library</h2><p>Find the right resource for your next learning goal.</p></div>
+        <span class="resource-count" id="resourceCount">0 resources</span>
+      </div>
+      <div class="filters" id="filters" aria-label="Filter by category">
+        <button class="filter active" data-category="All">All resources</button>
+        <button class="filter" data-category="School">School</button>
+        <button class="filter" data-category="Competitive Exams">Competitive exams</button>
+        <button class="filter" data-category="College">College</button>
+        <button class="filter" data-category="Notes">Notes</button>
+      </div>
+      <div class="resource-grid" id="resourceGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>No resources found</h3><p>Try another title, subject or category.</p></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-icon">✦</div>
+      <div><span class="section-kicker">LEARNING, MADE SIMPLE</span><h2>A library that goes wherever you do.</h2><p>EduPDF Library makes study resources easy to discover and access. No sign-up needed — just find a PDF and get started.</p></div>
+      <a href="#library" class="text-link">Browse resources <span>→</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">▤</span><span>EduPDF <b>Library</b></span></a><span>© <span id="year"></span> EduPDF Library. Learn at your own pace.</span></footer>
+
+  <dialog class="viewer-dialog" id="viewerDialog" aria-label="PDF viewer">
+    <div class="viewer-header"><div><span class="viewer-file-icon">PDF</span><strong id="viewerTitle">Document preview</strong></div><button class="close-viewer" id="closeViewer" aria-label="Close PDF viewer">✕</button></div>
+    <iframe id="pdfFrame" title="PDF document preview"></iframe>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
